@@ -18,17 +18,27 @@
 
 ## المميزات | Features
 
-- **Same Wi-Fi** — share on an existing network without activating an additional hotspot.
-- **Auto discovery** — mDNS and UDP, with QR and manual connection options.
-- **Wi-Fi Direct** and optional private hotspot for alternative local connections.
-- **Native TCP/UDP SOCKS5 core** and client-side Android VPN.
-- Live connection and usage statistics, guest access, and network diagnostics.
-- Arabic and English interface, GitHub release update checking.
-- No root or external VPS is required for local sharing.
+- مشاركة الإنترنت على نفس شبكة Wi-Fi بدون تشغيل نقطة اتصال إضافية.
+- اكتشاف الأجهزة القريبة تلقائياً والاتصال بضغطة واحدة.
+- الاتصال المباشر أو نقطة اتصال خاصة عند الحاجة.
+- مشاركة سريعة وسلسة مع عدة أجهزة.
+- الاتصال برمز QR أو الإدخال اليدوي.
+- إدارة الأجهزة والضيوف ومتابعة الاستهلاك.
+- واجهة عربية وإنجليزية، وبدون روت.
+
+## English
+
+- Share internet over the same Wi-Fi network, without an extra hotspot.
+- Automatic device discovery and one-tap connection.
+- Direct connection and private hotspot options.
+- Fast, smooth sharing with multiple devices.
+- QR code or manual connection.
+- Guest management and live usage statistics.
+- Arabic and English interface. No root required.
 
 ## Download | التنزيل
 
-Official signed APKs are distributed only through [GitHub Releases](https://github.com/ibrahim2023-2029/NetShare/releases). This repository contains release documentation and the public website, **not the Android application source**.
+Android 7.0 أو أحدث · Android 7.0+
 
 | Variant | Compatibility | Download |
 |---|---|---|
@@ -37,19 +47,12 @@ Official signed APKs are distributed only through [GitHub Releases](https://gith
 | x86_64 | Compatible x86-64 devices and emulators | [APK · 9.54 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-x86_64-release.apk) |
 | universal | All supported native architectures | [APK · 24.40 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-universal-release.apk) |
 
-Minimum: **Android 7.0 (API 24)**. Check the [SHA-256 checksums](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/SHA256SUMS.txt) included with the release. Android may ask you to allow installation from this download source. Install only the official signed package.
+اختر ARM64 لمعظم الهواتف الحديثة، أو Universal إذا لم تكن متأكدًا.
 
-## الاستخدام
-
-1. اتصل بنفس شبكة Wi-Fi على الجهازين أو استخدم Wi-Fi Direct حسب الإمكانية.
-2. افتح NetShare على المشارك واضغط ابدأ المشاركة.
-3. افتح التطبيق على المستقبل واختر الجهاز المكتشف، ثم وافق على إذن VPN عند الطلب.
-
-إذا كانت الشبكة تعزل الأجهزة عن بعضها، جرّب Wi-Fi Direct أو نقطة الاتصال الخاصة. استخدم التطبيق فقط على الشبكات المصرّح لك بمشاركتها. السرعة الفعلية تعتمد على الشبكة والأجهزة، ولا توجد سرعة رقمية مضمونة.
-
-## Credits & licenses
-
-Developed by **Jarghoun | جرغون**. Bundled third-party license notices are provided in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). NetShare contributors and native-library copyright notices are retained in [LICENSE](LICENSE).
+[جميع الإصدارات / All releases](https://github.com/ibrahim2023-2029/NetShare/releases)
 
 ---
-<p align="center"><strong>NetShare · Jarghoun | جرغون</strong><br>Designed for local connectivity.</p>
+
+<p align="center">NetShare · Jarghoun | جرغون</p>
+
+[Licenses](THIRD-PARTY-NOTICES.txt)
