@@ -30,14 +30,14 @@
 
 Official signed APKs are distributed only through [GitHub Releases](https://github.com/ibrahim2023-2029/NetShare/releases). This repository contains release documentation and the public website, **not the Android application source**.
 
-| Variant | Compatibility |
-|---|---|
-| arm64-v8a | Most modern Android phones (recommended) |
-| armeabi-v7a | Older 32-bit ARM phones |
-| x86_64 | Compatible x86-64 devices and emulators |
-| universal | All supported native architectures |
+| Variant | Compatibility | Download |
+|---|---|---|
+| arm64-v8a | Most modern Android phones (recommended) | [APK · 8.60 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-arm64-v8a-release.apk) |
+| armeabi-v7a | Older 32-bit ARM phones | [APK · 6.84 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-armeabi-v7a-release.apk) |
+| x86_64 | Compatible x86-64 devices and emulators | [APK · 9.54 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-x86_64-release.apk) |
+| universal | All supported native architectures | [APK · 24.40 MiB](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/NetShare-v0.6-universal-release.apk) |
 
-Minimum: **Android 7.0 (API 24)**. Check the SHA-256 checksums included with the release. Android may ask you to allow installation from this download source. Install only the official signed package.
+Minimum: **Android 7.0 (API 24)**. Check the [SHA-256 checksums](https://github.com/ibrahim2023-2029/NetShare/releases/download/v0.6/SHA256SUMS.txt) included with the release. Android may ask you to allow installation from this download source. Install only the official signed package.
 
 ## الاستخدام
 
